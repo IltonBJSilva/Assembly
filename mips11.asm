@@ -1,0 +1,12 @@
+.data 
+
+	PI: .float 3.141592 
+
+
+.text 
+	li $v0, 2 #sistema, preare-se pra imprimir float
+	
+	lwc1 $f12, PI #no caso dos float, os registradores estão no co-processador 1 (cp1) SEMPRE devemos colocar o valor do float em #$f12, ou o valor correto não e impresso
+	syscall
+
+	
